@@ -1,0 +1,69 @@
+# AutoGen AI-Enhanced Development Framework
+# Requirements file
+
+# Core AutoGen
+pyautogen==0.2.0
+
+# LLM Integration
+openai>=1.3.0
+
+# Web Framework (for API examples)
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Security
+bcrypt==4.1.1
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.1
+
+# Monitoring & Logging
+prometheus-client==0.19.0
+python-json-logger==2.0.7
+
+# Code Quality
+black==23.11.0
+pylint==3.0.2
+mypy==1.7.1
+flake8==6.1.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.14
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+requests==2.31.0
+
+
+
+# Development
+ipython==8.17.2
+jupyter==1.0.0
+
+
+# Core AutoGen dependencies
+pyautogen>=0.2.27
+openai>=1.21.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Optional but recommended
+#docker>=7.0.0  # For DockerCommandLineCodeExecutor (safer code execution)
+
+# Development dependencies (optional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
